@@ -8,5 +8,5 @@ public class User {
     @Id
     private String id;
     private String username;
-    private String password; // Will be encrypted later with security
+    private String password;
 }
