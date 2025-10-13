@@ -1,8 +1,0 @@
-package com.example.todoapp.repository;
-
-import com.example.todoapp.model.User;
-import org.springframework.data.mongodb.repository.MongoRepository;
-
-public interface UserRepository extends MongoRepository<User, String> {
-    User findByUsername(String username);
-}
